@@ -1,0 +1,2 @@
+# PHP Method Parameter Limit
+In PHP files, whenever a method takes more than 3 arguments, you must create a Model class (DTO) in `backend/src/Models` for the method parameters. Use this model to pass and read the values.

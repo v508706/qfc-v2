@@ -1,0 +1,21 @@
+my order 
+   done- filter not working
+   done- order details not showing items in the order 
+   done- option to repeat order
+    show cancel reason in order details
+
+
+Merchant 
+    order page - cancel with reason
+   done - setting - max open orders - donot allow more than that
+   Done-  Provide store name in left pane
+
+    Done-   Onboard new merchant
+
+    allow merchants to set delivery available or not. based on it show in customer page, if deleivery select, provide option to select data & time of
+    
+
+Login  
+    In Login Page , show existing user with phone number/ password
+    also have a link for new user to signup,when click
+    collect username/password/name, then create account & login
